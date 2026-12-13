@@ -1,0 +1,75 @@
+/* ==========================================================================
+   DSS93 STUDIO — Design Tokens ("Dark Hex Atelier")
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces */
+  --bg-void: #090A0D;
+  --bg-surface: #111318;
+  --bg-elevated: #171A21;
+  --bg-elevated-hover: #1D212B;
+  --bg-glass: rgba(17, 19, 24, 0.78);
+
+  /* Signature LED Hex Lighting & Accents */
+  --led-white: #F4F7FB;
+  --accent-ice: #C8E2FF;
+  --led-glow: rgba(200, 226, 255, 0.18);
+  --led-glow-strong: rgba(200, 226, 255, 0.34);
+  --status-live: #5EEAD4;
+  --status-warn: #FCD34D;
+
+  /* Typography Colors */
+  --text-primary: #F2F4F8;
+  --text-secondary: #9CA3B0;
+  --text-muted: #5E6573;
+  --text-on-led: #090A0D;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(244, 247, 251, 0.08);
+  --border-medium: rgba(244, 247, 251, 0.15);
+  --border-active: rgba(200, 226, 255, 0.52);
+
+  /* Fonts */
+  --font-display: 'Unbounded', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Type Scale (Mobile-First Fluid) */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-h2: clamp(1.35rem, 4.2vw, 2.25rem);
+  --text-h1: clamp(1.68rem, 5.8vw, 3.15rem);
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --gutter: 16px;
+  --section-py: 64px;
+
+  /* Geometry & Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 560ms;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 28px;
+    --section-py: 88px;
+  }
+}
+
+@media (min-width: 1140px) {
+  :root {
+    --gutter: 32px;
+    --section-py: 108px;
+  }
+}
