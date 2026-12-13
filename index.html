@@ -204,12 +204,15 @@
          ==================================================================== -->
     <section class="hero" aria-labelledby="hero-heading">
       <div class="hero-media" aria-hidden="true">
-        <img
-          src="./assets/img/hero-bmw-matte.jpg"
-          alt="Матовый чёрный BMW M4 в тёмном детейлинг-боксе Dss93 Studio под потолочными светодиодными сотами"
-          class="hero-photo"
-          fetchpriority="high"
-        >
+        <picture>
+          <source media="(max-width: 767px)" srcset="./assets/img/hero-bmw-matte-mobile.jpg">
+          <img
+            src="./assets/img/hero-bmw-matte.jpg"
+            alt="Матовый чёрный BMW M4 в тёмном детейлинг-боксе Dss93 Studio под потолочными светодиодными сотами"
+            class="hero-photo"
+            fetchpriority="high"
+          >
+        </picture>
         <div class="hero-vignette"></div>
       </div>
 
